@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Invora.API/Invora.API.csproj" />
+  <Project Path="Invora.Application/Invora.Application.csproj" />
+  <Project Path="Invora.Domain/Invora.Domain.csproj" />
+  <Project Path="Invora.Infrastructure/Invora.Infrastructure.csproj" />
+</Solution>
